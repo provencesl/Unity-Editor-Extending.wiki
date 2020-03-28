@@ -37,7 +37,8 @@ public class TestEditor : Editor
 ```
 
 方式二：
-
+ 
+```
 [CustomEditor(typeof(TestEditor))]
 public class TestEditor : Editor
 {
@@ -60,7 +61,7 @@ public class TestEditor : Editor
 
 }
 
-
+```
 
 
 
