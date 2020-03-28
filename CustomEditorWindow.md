@@ -1,6 +1,18 @@
 ## 继承自EditorWindow:
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 ### 消息事件：
 
 * Awake：当新窗体被打开时回调
@@ -19,6 +31,11 @@
 点击关闭MyWindow时：多个 OnGUI -> OnLostFocus -> OnDisable -> OnDestroy
 
 
+
+
+
+
+通过OnGUI()
 
 
 ```
