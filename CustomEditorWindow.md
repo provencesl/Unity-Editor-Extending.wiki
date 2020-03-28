@@ -27,15 +27,15 @@
 * Update：在可显示的情况下每秒调用许多次
 
 
-点击触发打开MyWindow时：Awake -> OnEnable -> OnFocus -> 多个 OnGUI
-点击关闭MyWindow时：多个 OnGUI -> OnLostFocus -> OnDisable -> OnDestroy
+1. 点击触发打开MyWindow时：Awake -> OnEnable -> OnFocus -> 多个 OnGUI
+1. 点击关闭MyWindow时：多个 OnGUI -> OnLostFocus -> OnDisable -> OnDestroy
 
 
 
 
 
 
-通过OnGUI()
+## 通过OnGUI()绘制面板
 
 
 ```
